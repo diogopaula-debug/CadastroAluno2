@@ -1,0 +1,14 @@
+C:\Users\Aluno\Documents\Diogo\CadastroAluno2\bin\Debug\net10.0\CadastroAluno2.exe
+C:\Users\Aluno\Documents\Diogo\CadastroAluno2\bin\Debug\net10.0\CadastroAluno2.deps.json
+C:\Users\Aluno\Documents\Diogo\CadastroAluno2\bin\Debug\net10.0\CadastroAluno2.runtimeconfig.json
+C:\Users\Aluno\Documents\Diogo\CadastroAluno2\bin\Debug\net10.0\CadastroAluno2.dll
+C:\Users\Aluno\Documents\Diogo\CadastroAluno2\bin\Debug\net10.0\CadastroAluno2.pdb
+C:\Users\Aluno\Documents\Diogo\CadastroAluno2\obj\Debug\net10.0\CadastroAluno2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\Documents\Diogo\CadastroAluno2\obj\Debug\net10.0\CadastroAluno2.AssemblyInfoInputs.cache
+C:\Users\Aluno\Documents\Diogo\CadastroAluno2\obj\Debug\net10.0\CadastroAluno2.AssemblyInfo.cs
+C:\Users\Aluno\Documents\Diogo\CadastroAluno2\obj\Debug\net10.0\CadastroAluno2.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Documents\Diogo\CadastroAluno2\obj\Debug\net10.0\CadastroAluno2.dll
+C:\Users\Aluno\Documents\Diogo\CadastroAluno2\obj\Debug\net10.0\refint\CadastroAluno2.dll
+C:\Users\Aluno\Documents\Diogo\CadastroAluno2\obj\Debug\net10.0\CadastroAluno2.pdb
+C:\Users\Aluno\Documents\Diogo\CadastroAluno2\obj\Debug\net10.0\CadastroAluno2.genruntimeconfig.cache
+C:\Users\Aluno\Documents\Diogo\CadastroAluno2\obj\Debug\net10.0\ref\CadastroAluno2.dll
